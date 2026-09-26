@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by dlesieur, serjimen, danfern3, vjan-nie.*
+*This project has been created as part of the 42 curriculum by dlesieur, serjimen, danfern3, vjan-nie, shashemi.*
 
 <!--
   README STATUS — work in progress.
